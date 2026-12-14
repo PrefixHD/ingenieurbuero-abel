@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 300" fill="none" stroke="#477188" stroke-width="1" stroke-linejoin="round">
+  <defs>
+    <!-- Axonometric axes: (90,-21), (-75,-34), (0,-41) -->
+    <g id="post">
+      <path d="M0 0v-37l-5-2v37Z" fill="#c6d6de"/>
+      <path d="M0 0v-37l6-1.4v37Z" fill="#fafbf9"/>
+    </g>
+    <g id="bay">
+      <use href="#post"/>
+      <use href="#post" x="90" y="-21"/>
+      <use href="#post" x="180" y="-42"/>
+      <use href="#post" x="270" y="-63"/>
+    </g>
+    <g id="slab">
+      <path d="M0 0l270-63-150-68-270 63Z" fill="#f3f7f8"/>
+      <path d="M0 0l270-63v4L0 4Z" fill="#fbfcfc"/>
+      <path d="M0 0l-150-68v4L0 4Z" fill="#c5d6df"/>
+      <path d="M-75-34l270-63M90-21l-150-68M180-42 30-110" stroke-width=".55"/>
+    </g>
+    <g id="storey">
+      <g stroke-width=".75" opacity=".8">
+        <use href="#bay" x="-148" y="-66"/>
+        <use href="#bay" x="-75" y="-34"/>
+        <path d="M-149-103l270-63M-75-71l270-63M-60-126l150 68M30-147l150 68"/>
+      </g>
+      <path d="M14-55v-37l-47-21v37Z" fill="#cedde4"/>
+      <path d="M14-55v-37l42-10v37Z" fill="#edf3f5"/>
+      <path d="M20-56v-27l14-3v26M39-61v-27l13-3v27" stroke-width=".75"/>
+      <use href="#post" x="-139" y="-67"/>
+      <use href="#post" x="-72" y="-36"/>
+      <use href="#post" y="-4"/>
+      <use href="#post" x="87" y="-24"/>
+      <use href="#post" x="177" y="-45"/>
+      <use href="#post" x="261" y="-65"/>
+      <path d="M0-31l261-61v-5L0-36l-139-63v5Z" fill="#e1eaef"/>
+      <path d="M0-31v-5M-139-64l67-36m-67 4 67 62" stroke-width=".85"/>
+      <use href="#slab" y="-41"/>
+    </g>
+    <path id="tick" d="M-3.5 4 3.5-4" stroke-width="1.3"/>
+  </defs>
+  <g transform="translate(210 261)">
+    <g stroke-width=".6" opacity=".78">
+      <path d="M-208-54.5 190-147M-192-7l447-104M-135 31.5 326-76M-205-93 72 33M-110-112l263 119M-37-140 237-16M35-170 317-42"/>
+      <path d="M-150-43v-132M0 31v-199M270-35v-193M120-104v-154M-60-65v-158M30-97v-157M-75-14v-158M90 13v-187M180-11v-194" stroke-dasharray="8 3 2 3"/>
+      <path d="M-202-88l92 41M-200-129l114 51M-200-170l130 59M-182-59v-125M-198-76l75 34M311-52v-144M242-56l80-19M250-99l72-17M250-140l72-17M237-178l85-20"/>
+      <path d="M-160-145 147-217M-186-166 40-63M-67-88l360-84M-10-241 301-100" stroke-dasharray="5 4"/>
+    </g>
+    <use href="#slab"/>
+    <use href="#storey"/>
+    <use href="#storey" y="-41"/>
+    <g transform="translate(-12 -91)">
+      <use href="#post" x="-102" y="-46"/>
+      <use href="#post" x="-13" y="-67"/>
+      <use href="#post" x="77" y="-88"/>
+      <use href="#post" x="166" y="-109"/>
+      <path d="M0 0v-37l-102-46v37Z" fill="#e1eaef"/>
+      <path d="M-9-4v-25l-21-9v24m-10-4v-25l-21-9v25m-10-5v-25l-21-9v25"/>
+      <use href="#bay"/>
+      <path d="M0-31l272-64v-5L0-36Z" fill="#e1eaef"/>
+      <path d="M-6-38l282-66-108-49-282 66Z" fill="#fafbf9"/>
+      <path d="M-6-38l282-66v4L-6-34Z" fill="#f3f7f8"/>
+      <path d="M-6-38l-108-49v4L-6-34Z" fill="#c5d6df"/>
+      <path stroke-width=".6" d="M-88-75l282-66m-255 78 282-66M-34-51l282-66M0-39l-108-49M45-50-63-99M90-61-18-110M135-71 27-120M180-82 72-131M225-92 117-141M270-103 162-152"/>
+    </g>
+    <g stroke-width=".65">
+      <path d="M-41-122l331-78M-160-170 193-253M-32-266l334 151M-171-195 40-99M-18-107v-50M264-172v-52M-126-151v-45M156-225v-32"/>
+      <path d="M-13 13 293-58M-2 28l303-71M-179-66 16 22M0 7l28 12m61-34 28 12m62-35 28 12m62-35 28 12"/>
+      <path d="M-10 21 291-49M-163-46 17-88M-90-12l294-69M-16 3 292-69" stroke-dasharray="7 3 1 3"/>
+    </g>
+    <use href="#tick" x="-182" y="-82"/><use href="#tick" x="-182" y="-123"/><use href="#tick" x="-182" y="-164"/>
+    <use href="#tick" x="311" y="-73"/><use href="#tick" x="311" y="-114"/><use href="#tick" x="311" y="-155"/><use href="#tick" x="311" y="-196"/>
+    <use href="#tick" x="6" y="12"/><use href="#tick" x="96" y="-9"/><use href="#tick" x="186" y="-30"/><use href="#tick" x="276" y="-51"/>
+  </g>
+</svg>
